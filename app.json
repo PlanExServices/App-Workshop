@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "The App Workshop",
+    "slug": "app-workshop",
+    "version": "1.3.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "appworkshop",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.appworkshop.kids"
+    },
+    "android": {
+      "package": "com.appworkshop.kids",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "backgroundColor": "#FFD166"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "static",
+      "bundler": "metro",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#4C3ED9",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 160
+        }
+      ],
+      [
+        "expo-sharing",
+        {
+          "ios": {
+            "infoPlist": {
+              "NSPhotoLibraryAddUsageDescription": "Lets an inventor save their app blueprint PDF to Photos."
+            }
+          }
+        }
+      ]
+    ]
+  }
+}
